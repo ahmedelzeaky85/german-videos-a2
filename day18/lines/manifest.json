@@ -1,0 +1,200 @@
+{
+ "level": "a2",
+ "day": 18,
+ "count": 24,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "de-a2-day18-s01",
+   "fr": "Hallo Omar, wie war dein Urlaub?",
+   "ar": "أهلاً عمر، كانت إيه إجازتك؟",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "de-a2-day18-s02",
+   "fr": "Er war wunderbar. Wir waren in Wien.",
+   "ar": "كانت رائعة. كنا في فيينا",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "de-a2-day18-s03",
+   "fr": "Wie lange wart ihr dort?",
+   "ar": "قعدتوا هناك قد إيه؟",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "de-a2-day18-s04",
+   "fr": "Eine Woche. Wir sind mit dem Zug gefahren.",
+   "ar": "أسبوع. سافرنا بالقطر",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "de-a2-day18-s05",
+   "fr": "Wo habt ihr gewohnt?",
+   "ar": "سكنتوا فين؟",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "de-a2-day18-s06",
+   "fr": "In einem kleinen Hotel im Zentrum.",
+   "ar": "في فندق صغير في وسط البلد",
+   "bytes": 18624
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "de-a2-day18-s07",
+   "fr": "Was habt ihr besichtigt?",
+   "ar": "زرتوا إيه؟",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "de-a2-day18-s08",
+   "fr": "Das Schloss und viele Museen.",
+   "ar": "القصر ومتاحف كتير",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "de-a2-day18-s09",
+   "fr": "Wie war das Essen?",
+   "ar": "الأكل كان عامل إيه؟",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "de-a2-day18-s10",
+   "fr": "Ausgezeichnet. Die Torten waren fantastisch.",
+   "ar": "ممتاز. التورتات كانت خرافية",
+   "bytes": 29952
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "de-a2-day18-s11",
+   "fr": "Hast du viele Fotos gemacht?",
+   "ar": "صورت صور كتير؟",
+   "bytes": 16128
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "de-a2-day18-s12",
+   "fr": "Hunderte! Ich zeige sie dir gern.",
+   "ar": "مئات! هوريهالك بكل سرور",
+   "bytes": 19968
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "de-a2-day18-s13",
+   "fr": "Wie war das Wetter?",
+   "ar": "الجو كان عامل إيه؟",
+   "bytes": 10944
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "de-a2-day18-s14",
+   "fr": "Es hat zweimal geregnet, aber sonst war es sonnig.",
+   "ar": "مطرت مرتين وغير كده كان مشمس",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "de-a2-day18-s15",
+   "fr": "Möchtest du nächstes Jahr wieder hin?",
+   "ar": "عايز ترجع السنة الجاية؟",
+   "bytes": 16704
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "de-a2-day18-s16",
+   "fr": "Ja, aber diesmal nach Salzburg.",
+   "ar": "أيوه بس المرة دي سالزبورج",
+   "bytes": 24768
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "de-a2-day18-s17",
+   "fr": "Wenn ich Zeit hätte, würde ich mitkommen.",
+   "ar": "لو عندي وقت كنت هجي معاكم",
+   "bytes": 21312
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "de-a2-day18-s18",
+   "fr": "Du bist herzlich eingeladen.",
+   "ar": "إنتي معزومة",
+   "bytes": 16128
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "de-a2-day18-s19",
+   "fr": "Das ist nett. Ich überlege es mir.",
+   "ar": "لطيف. هفكر",
+   "bytes": 20352
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "de-a2-day18-s20",
+   "fr": "Es war ein unvergesslicher Urlaub.",
+   "ar": "كانت إجازة ما تتنسيش",
+   "bytes": 20544
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "de-a2-day18-s21",
+   "fr": "Ich freue mich für dich.",
+   "ar": "فرحان ليك",
+   "bytes": 13632
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "de-a2-day18-s22",
+   "fr": "Danke, Sara.",
+   "ar": "شكراً يا سارة",
+   "bytes": 10752
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "de-a2-day18-s23",
+   "fr": "Bis bald!",
+   "ar": "لحد قريب!",
+   "bytes": 9408
+  },
+  {
+   "line": 24,
+   "file": "day18-line024.mp3",
+   "sentence_id": "de-a2-day18-s24",
+   "fr": "Tschüss!",
+   "ar": "سلام!",
+   "bytes": 8448
+  }
+ ]
+}
