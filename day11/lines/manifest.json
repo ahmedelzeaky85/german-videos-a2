@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "de-a2-day11-s01",
+   "fr": "Ich denke, dass er recht hat.",
+   "ar": "أعتقد إنه معاه حق",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "de-a2-day11-s02",
+   "fr": "Ich weiß, dass du müde bist.",
+   "ar": "عارف إنك تعبان",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "de-a2-day11-s03",
+   "fr": "Wenn es regnet, bleibe ich zu Hause.",
+   "ar": "لما بتمطر بفضل في البيت",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "de-a2-day11-s04",
+   "fr": "Wenn ich Zeit habe, rufe ich dich an.",
+   "ar": "لو عندي وقت هكلمك",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "de-a2-day11-s05",
+   "fr": "Er sagt, dass er morgen kommt.",
+   "ar": "بيقول إنه هييجي بكره",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "de-a2-day11-s06",
+   "fr": "Es ist schön, dass du hier bist.",
+   "ar": "حلو إنك هنا",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "de-a2-day11-s07",
+   "fr": "Wenn du willst, können wir gehen.",
+   "ar": "لو عايز نقدر نمشي",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "de-a2-day11-s08",
+   "fr": "Ich hoffe, dass du gesund bleibst.",
+   "ar": "بتمنى تفضل بصحة",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "de-a2-day11-s09",
+   "fr": "Wenn man Deutsch lernt, braucht man Geduld.",
+   "ar": "لما بنتعلم ألماني بنحتاج صبر",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "de-a2-day11-s10",
+   "fr": "Ich glaube, dass es wahr ist.",
+   "ar": "أعتقد إنه حقيقي",
+   "bytes": 16512
+  }
+ ]
+}

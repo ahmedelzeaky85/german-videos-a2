@@ -1,0 +1,200 @@
+{
+ "level": "a2",
+ "day": 12,
+ "count": 24,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "de-a2-day12-s01",
+   "fr": "Guten Tag, ich möchte einen Termin vereinbaren.",
+   "ar": "نهارك سعيد، عايز أحجز موعد",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "de-a2-day12-s02",
+   "fr": "Haben Sie Beschwerden?",
+   "ar": "عندك أعراض؟",
+   "bytes": 11712
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "de-a2-day12-s03",
+   "fr": "Seit drei Tagen habe ich Husten und Halsschmerzen.",
+   "ar": "بقالي تلات أيام بكح ورقبتي بتوجعني",
+   "bytes": 26688
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "de-a2-day12-s04",
+   "fr": "Haben Sie Fieber?",
+   "ar": "عندك سخونية؟",
+   "bytes": 11712
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "de-a2-day12-s05",
+   "fr": "Ja, ein bisschen.",
+   "ar": "أيوه، شوية",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "de-a2-day12-s06",
+   "fr": "Kommen Sie morgen um zehn Uhr.",
+   "ar": "تعالى بكره الساعة عشرة",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "de-a2-day12-s07",
+   "fr": "Geht es auch heute Nachmittag?",
+   "ar": "ينفع النهارده بعد الضهر؟",
+   "bytes": 16512
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "de-a2-day12-s08",
+   "fr": "Leider nicht. Morgen ist der nächste freie Termin.",
+   "ar": "للأسف لا. بكره أقرب ميعاد",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "de-a2-day12-s09",
+   "fr": "Gut, dann komme ich morgen.",
+   "ar": "تمام، هجي بكره",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "de-a2-day12-s10",
+   "fr": "Wie ist Ihr Name?",
+   "ar": "اسمك إيه؟",
+   "bytes": 11328
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "de-a2-day12-s11",
+   "fr": "Ahmed Abdelhamid.",
+   "ar": "أحمد عبد الحميد",
+   "bytes": 17088
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "de-a2-day12-s12",
+   "fr": "Bitte bringen Sie Ihre Versicherungskarte mit.",
+   "ar": "من فضلك هات كارت التأمين",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "de-a2-day12-s13",
+   "fr": "Selbstverständlich.",
+   "ar": "طبعاً",
+   "bytes": 13248
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "de-a2-day12-s14",
+   "fr": "Am nächsten Tag beim Arzt.",
+   "ar": "تاني يوم عند الدكتور",
+   "bytes": 18624
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "de-a2-day12-s15",
+   "fr": "Guten Morgen. Was fehlt Ihnen?",
+   "ar": "صباح الخير. إيه اللي تعبك؟",
+   "bytes": 19584
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "de-a2-day12-s16",
+   "fr": "Ich habe Husten und fühle mich schwach.",
+   "ar": "عندي كحة وحاسس بضعف",
+   "bytes": 24768
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "de-a2-day12-s17",
+   "fr": "Ich untersuche Sie kurz.",
+   "ar": "هفحصك سريع",
+   "bytes": 15552
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "de-a2-day12-s18",
+   "fr": "Es ist nichts Ernstes.",
+   "ar": "مفيش حاجة خطيرة",
+   "bytes": 15744
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "de-a2-day12-s19",
+   "fr": "Ich verschreibe Ihnen Medikamente.",
+   "ar": "هكتبلك أدوية",
+   "bytes": 17472
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "de-a2-day12-s20",
+   "fr": "Dreimal täglich nach dem Essen.",
+   "ar": "تلات مرات يومياً بعد الأكل",
+   "bytes": 20928
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "de-a2-day12-s21",
+   "fr": "Bleiben Sie ein paar Tage zu Hause.",
+   "ar": "فضل في البيت كام يوم",
+   "bytes": 19392
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "de-a2-day12-s22",
+   "fr": "Trinken Sie viel Tee.",
+   "ar": "اشرب شاي كتير",
+   "bytes": 14208
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "de-a2-day12-s23",
+   "fr": "Vielen Dank, Herr Doktor.",
+   "ar": "شكراً يا دكتور",
+   "bytes": 14784
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "de-a2-day12-s24",
+   "fr": "Gute Besserung!",
+   "ar": "الشفا العاجل!",
+   "bytes": 10368
+  }
+ ]
+}
