@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "de-a2-day04-s01",
+   "fr": "Ich muss heute arbeiten.",
+   "ar": "لازم أشتغل النهارده",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "de-a2-day04-s02",
+   "fr": "Du darfst hier nicht rauchen.",
+   "ar": "ماينفعش تدخن هنا",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "de-a2-day04-s03",
+   "fr": "Er kann sehr gut kochen.",
+   "ar": "بيعرف يطبخ كويس جداً",
+   "bytes": 16512
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "de-a2-day04-s04",
+   "fr": "Wir wollen ins Kino gehen.",
+   "ar": "عايزين نروح السينما",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "de-a2-day04-s05",
+   "fr": "Sie soll mehr schlafen.",
+   "ar": "المفروض تنام أكتر",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "de-a2-day04-s06",
+   "fr": "Ich möchte einen Termin vereinbaren.",
+   "ar": "عايز أحجز موعد",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "de-a2-day04-s07",
+   "fr": "Kannst du mir bitte helfen?",
+   "ar": "ممكن تساعدني من فضلك؟",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "de-a2-day04-s08",
+   "fr": "Man muss nicht alles wissen.",
+   "ar": "مش لازم نعرف كل حاجة",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "de-a2-day04-s09",
+   "fr": "Darf ich hereinkommen?",
+   "ar": "أقدر أدخل؟",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "de-a2-day04-s10",
+   "fr": "Wir müssen früh aufstehen.",
+   "ar": "لازم نصحى بدري",
+   "bytes": 15744
+  }
+ ]
+}
