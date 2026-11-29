@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "de-a2-day20-s01",
+   "fr": "Ich besuche einen Deutschkurs.",
+   "ar": "بحضر كورس ألماني",
+   "bytes": 16512
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "de-a2-day20-s02",
+   "fr": "Der Unterricht beginnt um neun.",
+   "ar": "الدرس بيبدأ الساعة تسعة",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "de-a2-day20-s03",
+   "fr": "Die Prüfung ist nächste Woche.",
+   "ar": "الامتحان الأسبوع الجاي",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "de-a2-day20-s04",
+   "fr": "Ich muss noch viele Vokabeln lernen.",
+   "ar": "لسه لازم أتعلم مفردات كتير",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "de-a2-day20-s05",
+   "fr": "Unsere Lehrerin erklärt sehr gut.",
+   "ar": "مدرستنا بتشرح كويس جداً",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "de-a2-day20-s06",
+   "fr": "Hast du die Hausaufgaben gemacht?",
+   "ar": "عملت الواجب؟",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "de-a2-day20-s07",
+   "fr": "Er studiert Informatik an der Universität.",
+   "ar": "بيدرس علوم حاسب في الجامعة",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "de-a2-day20-s08",
+   "fr": "Ich habe die Prüfung bestanden.",
+   "ar": "نجحت في الامتحان",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "de-a2-day20-s09",
+   "fr": "Sie ist durchgefallen.",
+   "ar": "هي سقطت",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "de-a2-day20-s10",
+   "fr": "Lernen macht mir Spaß.",
+   "ar": "التعلم ممتع بالنسبة لي",
+   "bytes": 15168
+  }
+ ]
+}
