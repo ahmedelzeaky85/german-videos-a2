@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "de-a2-day09-s01",
+   "fr": "Nächstes Jahr werde ich nach Deutschland fahren.",
+   "ar": "السنة الجاية هسافر ألمانيا",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "de-a2-day09-s02",
+   "fr": "Ich habe vor, Medizin zu studieren.",
+   "ar": "ناوي أدرس طب",
+   "bytes": 21312
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "de-a2-day09-s03",
+   "fr": "Morgen wird es regnen.",
+   "ar": "بكره هتمطر",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "de-a2-day09-s04",
+   "fr": "Wir planen eine Reise.",
+   "ar": "بنخطط لرحلة",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "de-a2-day09-s05",
+   "fr": "Was hast du am Wochenende vor?",
+   "ar": "ناوي على إيه في الويك إند؟",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "de-a2-day09-s06",
+   "fr": "Ich hoffe, dass es klappt.",
+   "ar": "بتمنى إنها تنجح",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "de-a2-day09-s07",
+   "fr": "Sie wird bald Ärztin sein.",
+   "ar": "هتبقى دكتورة قريب",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "de-a2-day09-s08",
+   "fr": "Wir wollen ein Haus kaufen.",
+   "ar": "عايزين نشتري بيت",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "de-a2-day09-s09",
+   "fr": "In zwei Wochen habe ich Urlaub.",
+   "ar": "بعد أسبوعين عندي إجازة",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "de-a2-day09-s10",
+   "fr": "Das schaffe ich schon.",
+   "ar": "هقدر أعملها",
+   "bytes": 11328
+  }
+ ]
+}

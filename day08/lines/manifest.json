@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "de-a2-day08-s01",
+   "fr": "Ich wasche mich jeden Morgen.",
+   "ar": "باخد دش كل صبح",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "de-a2-day08-s02",
+   "fr": "Er freut sich auf die Ferien.",
+   "ar": "فرحان بالإجازة",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "de-a2-day08-s03",
+   "fr": "Wir treffen uns um drei Uhr.",
+   "ar": "هنتقابل الساعة تلاتة",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "de-a2-day08-s04",
+   "fr": "Sie interessiert sich für Kunst.",
+   "ar": "مهتمة بالفن",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "de-a2-day08-s05",
+   "fr": "Ich muss mich beeilen.",
+   "ar": "لازم أستعجل",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "de-a2-day08-s06",
+   "fr": "Hast du dich erkältet?",
+   "ar": "اتبردت؟",
+   "bytes": 13632
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "de-a2-day08-s07",
+   "fr": "Setz dich bitte.",
+   "ar": "اقعد من فضلك",
+   "bytes": 10752
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "de-a2-day08-s08",
+   "fr": "Ich erinnere mich gut daran.",
+   "ar": "فاكر ده كويس",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "de-a2-day08-s09",
+   "fr": "Wir sehen uns morgen.",
+   "ar": "هنشوف بعض بكره",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "de-a2-day08-s10",
+   "fr": "Er ärgert sich über den Lärm.",
+   "ar": "متضايق من الدوشة",
+   "bytes": 19392
+  }
+ ]
+}
