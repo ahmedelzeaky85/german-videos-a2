@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "de-a2-day23-s01",
+   "fr": "Wir haben eine Stadtrundfahrt gemacht.",
+   "ar": "عملنا جولة في المدينة",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "de-a2-day23-s02",
+   "fr": "Das Schloss ist sehr alt.",
+   "ar": "القصر قديم جداً",
+   "bytes": 18432
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "de-a2-day23-s03",
+   "fr": "Der Eintritt kostet zehn Euro.",
+   "ar": "الدخول بعشرة يورو",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "de-a2-day23-s04",
+   "fr": "Wir haben viele Fotos gemacht.",
+   "ar": "صورنا صور كتير",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "de-a2-day23-s05",
+   "fr": "Der Strand war überfüllt.",
+   "ar": "الشاطئ كان زحمة",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "de-a2-day23-s06",
+   "fr": "Im Hotel gab es ein Frühstücksbuffet.",
+   "ar": "في الفندق كان في بوفيه فطار",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "de-a2-day23-s07",
+   "fr": "Wir sind jeden Tag gewandert.",
+   "ar": "كنا بنتمشى كل يوم",
+   "bytes": 17472
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "de-a2-day23-s08",
+   "fr": "Das Essen war ausgezeichnet.",
+   "ar": "الأكل كان ممتاز",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "de-a2-day23-s09",
+   "fr": "Ich möchte nächstes Jahr wiederkommen.",
+   "ar": "عايز أرجع السنة الجاية",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "de-a2-day23-s10",
+   "fr": "Es war ein unvergesslicher Urlaub.",
+   "ar": "كانت إجازة ما تتنسيش",
+   "bytes": 23424
+  }
+ ]
+}

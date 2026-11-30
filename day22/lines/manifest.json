@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "de-a2-day22-s01",
+   "fr": "Fahren Sie bis zur Kreuzung.",
+   "ar": "روح لحد التقاطع",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "de-a2-day22-s02",
+   "fr": "Biegen Sie dann nach links ab.",
+   "ar": "وبعدين لف شمال",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "de-a2-day22-s03",
+   "fr": "Das Rathaus liegt am Marktplatz.",
+   "ar": "البلدية على ميدان السوق",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "de-a2-day22-s04",
+   "fr": "Die Brücke ist gleich hinter der Kirche.",
+   "ar": "الكوبري ورا الكنيسة على طول",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "de-a2-day22-s05",
+   "fr": "Nehmen Sie die zweite Straße rechts.",
+   "ar": "خد تاني شارع يمين",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "de-a2-day22-s06",
+   "fr": "Wie lange dauert die Fahrt?",
+   "ar": "الرحلة بتاخد قد إيه؟",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "de-a2-day22-s07",
+   "fr": "Man kann dort gut parken.",
+   "ar": "ممكن نركن هناك كويس",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "de-a2-day22-s08",
+   "fr": "Das ist nur zehn Minuten entfernt.",
+   "ar": "ده بعيد عشر دقايق بس",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "de-a2-day22-s09",
+   "fr": "Ich habe mich verlaufen.",
+   "ar": "تهت",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "de-a2-day22-s10",
+   "fr": "Können Sie mir den Weg zeigen?",
+   "ar": "ممكن تورّيني الطريق؟",
+   "bytes": 17664
+  }
+ ]
+}
