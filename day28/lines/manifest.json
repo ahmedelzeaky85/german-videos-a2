@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "de-a2-day28-s01",
+   "fr": "Wir sollten weniger Plastik benutzen.",
+   "ar": "المفروض نستخدم بلاستيك أقل",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "de-a2-day28-s02",
+   "fr": "Ich fahre lieber mit dem Fahrrad.",
+   "ar": "بفضل أركب العجلة",
+   "bytes": 16704
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "de-a2-day28-s03",
+   "fr": "Die Luft in der Stadt ist schmutzig.",
+   "ar": "الهوا في المدينة وسخ",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "de-a2-day28-s04",
+   "fr": "Man muss den Müll trennen.",
+   "ar": "لازم نفصل الزبالة",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "de-a2-day28-s05",
+   "fr": "Der Park ist ein Ort der Ruhe.",
+   "ar": "الحديقة مكان هادي",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "de-a2-day28-s06",
+   "fr": "Erneuerbare Energie ist wichtig.",
+   "ar": "الطاقة المتجددة مهمة",
+   "bytes": 21504
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "de-a2-day28-s07",
+   "fr": "Das Klima verändert sich.",
+   "ar": "المناخ بيتغير",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "de-a2-day28-s08",
+   "fr": "Wir sollten Wasser sparen.",
+   "ar": "المفروض نوفر مياه",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "de-a2-day28-s09",
+   "fr": "Jeder kann etwas tun.",
+   "ar": "كل واحد يقدر يعمل حاجة",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "de-a2-day28-s10",
+   "fr": "Die Zukunft liegt in unseren Händen.",
+   "ar": "المستقبل في إيدينا",
+   "bytes": 20928
+  }
+ ]
+}

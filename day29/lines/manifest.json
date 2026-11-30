@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "de-a2-day29-s01",
+   "fr": "Gestern bin ich nach Berlin gefahren.",
+   "ar": "امبارح سافرت برلين",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "de-a2-day29-s02",
+   "fr": "Ich muss heute früh aufstehen.",
+   "ar": "لازم أصحى بدري النهارده",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "de-a2-day29-s03",
+   "fr": "Mein Bruder ist größer als ich.",
+   "ar": "أخويا أطول مني",
+   "bytes": 18048
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "de-a2-day29-s04",
+   "fr": "Ich bleibe zu Hause, weil ich krank bin.",
+   "ar": "هفضل في البيت لأني عيان",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "de-a2-day29-s05",
+   "fr": "Könnten Sie mir bitte helfen?",
+   "ar": "ممكن تساعدني من فضلك؟",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "de-a2-day29-s06",
+   "fr": "Wenn ich Zeit habe, rufe ich dich an.",
+   "ar": "لو عندي وقت هكلمك",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "de-a2-day29-s07",
+   "fr": "Das ist die Stadt, in der ich geboren bin.",
+   "ar": "دي المدينة اللي اتولدت فيها",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "de-a2-day29-s08",
+   "fr": "Wenn ich Geld hätte, würde ich reisen.",
+   "ar": "لو معايا فلوس كنت هسافر",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "de-a2-day29-s09",
+   "fr": "Ich habe die Prüfung bestanden.",
+   "ar": "نجحت في الامتحان",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "de-a2-day29-s10",
+   "fr": "Alles Gute zum Geburtstag!",
+   "ar": "كل سنة وإنت طيب",
+   "bytes": 15744
+  }
+ ]
+}
