@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "de-a2-day26-s01",
+   "fr": "Wenn ich Geld hätte, würde ich reisen.",
+   "ar": "لو معايا فلوس كنت هسافر",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "de-a2-day26-s02",
+   "fr": "Ich wäre gern Pilot.",
+   "ar": "كنت أتمنى أبقى طيار",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "de-a2-day26-s03",
+   "fr": "Hätte ich mehr Zeit, würde ich Sport machen.",
+   "ar": "لو عندي وقت أكتر كنت هعمل رياضة",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "de-a2-day26-s04",
+   "fr": "Es wäre schön, wenn du kommst.",
+   "ar": "هيبقى حلو لو جيت",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "de-a2-day26-s05",
+   "fr": "Ich würde dir gern helfen.",
+   "ar": "كنت هساعدك بكل سرور",
+   "bytes": 16128
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "de-a2-day26-s06",
+   "fr": "Wenn er nur nicht so spät käme!",
+   "ar": "يا ريته ماييجيش متأخر!",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "de-a2-day26-s07",
+   "fr": "An deiner Stelle würde ich nicht gehen.",
+   "ar": "لو مكانك ما كنتش هروح",
+   "bytes": 19968
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "de-a2-day26-s08",
+   "fr": "Das wäre perfekt.",
+   "ar": "ده هيبقى مثالي",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "de-a2-day26-s09",
+   "fr": "Wenn ich du wäre, würde ich zusagen.",
+   "ar": "لو كنت مكانك كنت هوافق",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "de-a2-day26-s10",
+   "fr": "Ich wünschte, es wäre Sommer.",
+   "ar": "يا ريت يبقى صيف",
+   "bytes": 17472
+  }
+ ]
+}

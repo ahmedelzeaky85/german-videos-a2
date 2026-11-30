@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "de-a2-day25-s01",
+   "fr": "Das ist der Mann, der hier wohnt.",
+   "ar": "ده الراجل اللي ساكن هنا",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "de-a2-day25-s02",
+   "fr": "Das Buch, das ich lese, ist spannend.",
+   "ar": "الكتاب اللي بقراه مشوق",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "de-a2-day25-s03",
+   "fr": "Die Frau, die dort steht, ist meine Lehrerin.",
+   "ar": "الست اللي واقفة هناك مدرستي",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "de-a2-day25-s04",
+   "fr": "Ich suche das Café, das du empfohlen hast.",
+   "ar": "بدور على الكافيه اللي نصحت بيه",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "de-a2-day25-s05",
+   "fr": "Das ist die Stadt, in der ich geboren bin.",
+   "ar": "دي المدينة اللي اتولدت فيها",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "de-a2-day25-s06",
+   "fr": "Der Film, den wir gesehen haben, war lustig.",
+   "ar": "الفيلم اللي شفناه كان مضحك",
+   "bytes": 20928
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "de-a2-day25-s07",
+   "fr": "Die Kinder, die spielen, sind laut.",
+   "ar": "الأطفال اللي بيلعبوا صوتهم عالي",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "de-a2-day25-s08",
+   "fr": "Das ist das Haus, das ich kaufen will.",
+   "ar": "ده البيت اللي عايز أشتريه",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "de-a2-day25-s09",
+   "fr": "Wo ist der Schlüssel, den ich gesucht habe?",
+   "ar": "فين المفتاح اللي كنت بدور عليه؟",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "de-a2-day25-s10",
+   "fr": "Ich kenne einen Mann, der gut kocht.",
+   "ar": "أعرف راجل بيطبخ كويس",
+   "bytes": 21504
+  }
+ ]
+}

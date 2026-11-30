@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "de-a2-day27-s01",
+   "fr": "In Deutschland feiert man Weihnachten.",
+   "ar": "في ألمانيا بيحتفلوا بالكريسماس",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "de-a2-day27-s02",
+   "fr": "Wir feiern Ramadan mit der Familie.",
+   "ar": "بنحتفل برمضان مع العيلة",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "de-a2-day27-s03",
+   "fr": "Zum Geburtstag schenkt man Blumen.",
+   "ar": "في عيد الميلاد بنهدي ورد",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "de-a2-day27-s04",
+   "fr": "Das Fest dauert drei Tage.",
+   "ar": "العيد بيستمر تلات أيام",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "de-a2-day27-s05",
+   "fr": "Die Gäste kommen um sechs Uhr.",
+   "ar": "الضيوف بييجوا الساعة ستة",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "de-a2-day27-s06",
+   "fr": "Alles Gute zum Geburtstag!",
+   "ar": "كل سنة وإنت طيب",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "de-a2-day27-s07",
+   "fr": "Frohe Ostern!",
+   "ar": "عيد فصح سعيد",
+   "bytes": 12672
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "de-a2-day27-s08",
+   "fr": "Wir haben das ganze Haus geschmückt.",
+   "ar": "زينا البيت كله",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "de-a2-day27-s09",
+   "fr": "Die Tradition ist sehr alt.",
+   "ar": "التقليد ده قديم جداً",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "de-a2-day27-s10",
+   "fr": "Ich wünsche dir ein frohes Fest.",
+   "ar": "بتمنالك عيد سعيد",
+   "bytes": 16512
+  }
+ ]
+}
